@@ -1,0 +1,21 @@
+infector_id,sex,age,province,city,contact_number,infection_case,num_infected
+2000000205,female,70s,Gyeonggi-do,Seongnam-si,8,contact with patient,51
+4100000008,female,40s,Chungcheongnam-do,Cheonan-si,130,gym facility in Cheonan,27
+1400000209,female,,Incheon,Bupyeong-gu,,contact with patient,24
+2000000167,female,40s,Gyeonggi-do,Bucheon-si,,contact with patient,24
+2000000309,female,80s,Gyeonggi-do,Gunpo-si,,etc,21
+4100000006,female,40s,Chungcheongnam-do,Asan-si,41,contact with patient,21
+1000000125,female,50s,Seoul,Nowon-gu,,Guro-gu Call Center,18
+1200000031,female,60s,,,1160,Shincheonji Church,17
+2000000508,female,40s,Gyeonggi-do,Pyeongtaek-si,,overseas inflow,17
+2000000476,female,80s,Gyeonggi-do,Uijeongbu-si,,etc,15
+2000001153,,,Gyeonggi-do,Gunpo-si,,etc,15
+1400000102,male,,Incheon,Michuhol-gu,,Itaewon Clubs,12
+2000000125,male,80s,Gyeonggi-do,Seongnam-si,3,etc,11
+2000000835,,,Gyeonggi-do,Gunpo-si,,etc,11
+2000001076,,,Gyeonggi-do,Anyang-si,,etc,11
+1500000049,female,60s,Daejeon,Seo-gu,20,etc,10
+2000000908,,,Gyeonggi-do,Hwaseong-si,,etc,10
+6016000009,male,10s,Gyeongsangbuk-do,Yecheon-gun,,contact with patient,9
+1000000979,,,Seoul,Gwanak-gu,,Richway,8
+2000000114,female,70s,Gyeonggi-do,Seongnam-si,,contact with patient,8
